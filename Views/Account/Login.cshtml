@@ -1,0 +1,59 @@
+﻿@model APP_TO_DO.Models.LoginViewModel
+
+@{
+    ViewData["Title"] = "Iniciar Sesión";
+}
+
+<div class="phone">
+
+    <div class="gradient text-center p-5">
+
+        <h1>📅</h1>
+
+        <h2>Mis Recordatorios</h2>
+
+        <p>Organiza tu día de una forma sencilla</p>
+
+    </div>
+
+    <div class="container p-4">
+
+        <div class="card card-login p-4">
+
+            <h3 class="text-center mb-4">
+                Iniciar Sesión
+            </h3>
+
+            <form asp-action="Login" method="post">
+
+                <div class="mb-3">
+
+                    <label>Correo</label>
+
+                    <input asp-for="Usuario" class="form-control" placeholder="usuario@correo.com" />
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label>Contraseña</label>
+
+                    <input asp-for="Password" type="password" class="form-control" />
+
+                </div>
+
+                <button class="btn btn-purple w-100">
+
+                    <i class="bi bi-box-arrow-in-right"></i>
+
+                    Iniciar Sesión
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
