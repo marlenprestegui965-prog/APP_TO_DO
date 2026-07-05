@@ -1,4 +1,10 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿//MARLEN PRESTEGUI CASTRO
+Esta API permite realizar el inicio de sesión de los usuarios.
+Recibe un nombre de usuario y una contraseña, valida las
+credenciales mediante el servicio de autenticación y devuelve
+una respuesta indicando si el acceso fue exitoso o no.
+//
+using Microsoft.AspNetCore.Mvc;
 using APP_TO_DO.Models;
 using APP_TO_DO.Services;
 
