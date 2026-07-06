@@ -1,9 +1,9 @@
-﻿//MARLEN PRESTEGUI CASTRO
-Esta API permite realizar el inicio de sesión de los usuarios.
-Recibe un nombre de usuario y una contraseña, valida las
-credenciales mediante el servicio de autenticación y devuelve
-una respuesta indicando si el acceso fue exitoso o no.
-//
+﻿//Alan Angeles Anaya
+//Esta API se encarga de autenticar el acceso de los usuarios al sistema.
+//Recibe como entrada el nombre de usuario y la contraseña, verifica que
+//las credenciales sean válidas mediante el servicio de autenticación y
+//devuelve un resultado indicando si el inicio de sesión fue correcto o si las credenciales son incorrectas.
+
 using Microsoft.AspNetCore.Mvc;
 using APP_TO_DO.Models;
 using APP_TO_DO.Services;
